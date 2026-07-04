@@ -15,4 +15,4 @@ python train.py
 streamlit run app.py
 ```
 
-🔗 **Live App:** [Add your Streamlit link here after deploying]
+🔗 **Live App:** [Click here to open](https://sentiment-analyzer-zacpgqhkjuygnqjxmlfv6q.streamlit.app/)
